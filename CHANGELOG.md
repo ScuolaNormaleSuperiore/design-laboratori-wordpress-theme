@@ -29,6 +29,9 @@ TAGS: Aggiunto (Added), Modificato (Changed), Deprecato (Deprecated), Rimosso (R
 
 
 
+## [2.1.5] - 2026-11-26
+
+
 ## [2.1.4] - 2026-11-26
 ### Corretto
 - Corretta e aggiornata la CI e le lbrerie dis viluppo.
