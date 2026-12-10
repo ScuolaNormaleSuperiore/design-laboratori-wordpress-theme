@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Design Laboratori Italia\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-04-19 07:40+0000\n"
-"PO-Revision-Date: 2026-11-23 11:35+0000\n"
+"PO-Revision-Date: 2026-12-10 08:21+0000\n"
 "Last-Translator: Claudio Bat\n"
 "Language-Team: English (United States)\n"
 "Language: en_US\n"
@@ -60,7 +60,7 @@ msgid "(livello %d)"
 msgstr "(level %d)"
 
 #. 1: total items, 2: discarded, 3: processed, 4: updated, 5: ignored, 6: errors.
-#: inc/classes/class-indicoimporter.php:212
+#: inc/classes/class-dli-indicoimporter.php:213
 #, php-format
 msgid ""
 "*** Totali: %1$d - Scartati: %2$d - Processati: %3$d - Aggiornati: %4$d - "
@@ -70,7 +70,7 @@ msgstr ""
 "Ignored: %5$d - Errors: %6$d ***"
 
 #. 1: total items, 2: simulated (dry-run), 3: added, 4: updated, 5: ignored, 6: errors.
-#: inc/classes/class-patentimporter.php:228
+#: inc/classes/class-dli-irispatentimporter.php:231
 #, php-format
 msgid ""
 "*** Totali: %1$d - Simulati: %2$d - Aggiunti: %3$d - Aggiornati: %4$d - "
@@ -104,11 +104,11 @@ msgstr "Abstract"
 msgid "Abstract brevetto"
 msgstr "Patent abstract"
 
-#: inc/classes/class-patentmanager.php:118
+#: inc/classes/class-dli-patent-manager.php:118
 msgid "Abstract del brevetto"
 msgstr "Patent abstract"
 
-#: header.php:147 inc/reserved-area.php:483
+#: header.php:147 inc/reserved-area.php:495
 #: template-parts/common/reserved-area-access.php:25
 msgid "Accedi"
 msgstr "Login"
@@ -141,7 +141,7 @@ msgstr ""
 msgid "ACF e Polylang devono essere attivi."
 msgstr "ACF and Polylang must be active."
 
-#: inc/classes/class-patentmanager.php:52
+#: inc/classes/class-dli-patent-manager.php:52
 msgid "Aggiorna area tematica"
 msgstr "Update thematic area"
 
@@ -173,7 +173,7 @@ msgstr "Update resource type"
 msgid "Aggiornati"
 msgstr "Updated"
 
-#: inc/admin/class-dli-people-file-importer.php:108
+#: inc/admin/class-dli-people-file-importer.php:110
 msgid "Aggiornerebbe la persona (dry-run)."
 msgstr "Would update the person (dry run)."
 
@@ -189,7 +189,7 @@ msgstr "Add a publication type"
 msgid "Aggiungi un tipo risorsa"
 msgstr "Add a resource type"
 
-#: inc/classes/class-patentmanager.php:53
+#: inc/classes/class-dli-patent-manager.php:53
 msgid "Aggiungi un'area tematica"
 msgstr "Add a thematic area"
 
@@ -282,7 +282,7 @@ msgstr "Archive."
 msgid "Archivio progetti"
 msgstr "Project archive"
 
-#: inc/classes/class-patentmanager.php:55
+#: inc/classes/class-dli-patent-manager.php:55
 msgid "Area Tematica"
 msgstr "Thematic Area"
 
@@ -313,7 +313,7 @@ msgstr "Related topics:"
 msgid "Argomento:"
 msgstr "Topic:"
 
-#: inc/utils.php:1633
+#: inc/utils.php:1635
 msgid ""
 "ATTENZIONE: I seguenti plugin devono essere installati e attivati "
 "obbligatoriamente: "
@@ -329,7 +329,7 @@ msgstr "Research activities"
 msgid "attivo"
 msgstr "active"
 
-#: inc/reserved-area.php:482
+#: inc/reserved-area.php:494
 msgid "Autenticati con le credenziali istituzionali:"
 msgstr "Sign in with your institutional credentials:"
 
@@ -365,7 +365,7 @@ msgstr "Blog"
 msgid "Brevetti"
 msgstr "Patents"
 
-#: inc/classes/class-patentmanager.php:90
+#: inc/classes/class-dli-patent-manager.php:90
 msgid "Brevetto"
 msgstr "Patent"
 
@@ -373,7 +373,7 @@ msgstr "Patent"
 msgid "Campi booleani"
 msgstr "Boolean fields"
 
-#: inc/admin/class-dli-people-file-importer.php:52
+#: inc/admin/class-dli-people-file-importer.php:54
 msgid "Campi obbligatori mancanti o email non valida."
 msgstr "Required fields are missing or the email address is invalid."
 
@@ -407,7 +407,7 @@ msgstr "Category"
 #: page-templates/eventi.php:147 page-templates/eventi.php:152
 #: page-templates/notizie.php:127 page-templates/notizie.php:132
 #: template-parts/common/sezione-box-notizia.php:23
-#: template-parts/home/carousel.php:79
+#: template-parts/home/carousel.php:80
 #: template-parts/home/hp-list-article.php:66
 #: template-parts/home/hp-list-news.php:67
 #: template-parts/home/featured-contents/card-evento.php:65
@@ -418,11 +418,11 @@ msgid "Categoria correlata:"
 msgstr "Related category:"
 
 #: header.php:185 page-templates/cerca.php:86 page-templates/cerca.php:145
-#: template-parts/persone/filters.php:64
+#: template-parts/persone/filters.php:65
 msgid "Cerca"
 msgstr "Search"
 
-#: inc/classes/class-patentmanager.php:49
+#: inc/classes/class-dli-patent-manager.php:49
 msgid "Cerca area tematica"
 msgstr "Search thematic area"
 
@@ -437,7 +437,7 @@ msgstr "Search content"
 msgid "Cerca nel sito"
 msgstr "Search this site"
 
-#: template-parts/persone/filters.php:71
+#: template-parts/persone/filters.php:72
 #: template-parts/persone/view-tabella.php:164
 msgid "Cerca per nome, cognome, tipologia o struttura"
 msgstr "Search by first name, last name, type, or structure"
@@ -498,7 +498,7 @@ msgstr "Close the warning"
 msgid "Close"
 msgstr "Close"
 
-#: inc/classes/class-patentmanager.php:132
+#: inc/classes/class-dli-patent-manager.php:132
 msgid "Codice"
 msgstr "Code"
 
@@ -549,7 +549,8 @@ msgstr ""
 "Fill out the following form to subscribe to the newsletter, you will receive "
 "an email to confirm your subscription"
 
-#: page-templates/contatti.php:70 inc/classes/class-newslettermanager.php:172
+#: page-templates/contatti.php:70
+#: inc/classes/class-dli-newsletter-manager.php:56
 #: tests/integration/DLI_Contact_Form_Integration_Test.php:345
 #: tests/integration/DLI_Contact_Form_Integration_Test.php:355
 #: tests/integration/DLI_Contact_Form_Integration_Test.php:370
@@ -611,7 +612,7 @@ msgstr "Contacts"
 msgid "Contenuti in evidenza"
 msgstr "Featured content"
 
-#: template-parts/home/carousel.php:19
+#: template-parts/home/carousel.php:20
 msgid "Contenuti in primo piano"
 msgstr "Featured content"
 
@@ -671,14 +672,14 @@ msgstr "Created"
 msgid "Creati"
 msgstr "Created"
 
-#: inc/classes/class-base-importer.php:247
-#: inc/classes/class-base-importer.php:256
-#: inc/classes/class-base-importer.php:265
-#: inc/classes/class-base-importer.php:275
+#: inc/classes/class-dli-baseimporter.php:248
+#: inc/classes/class-dli-baseimporter.php:257
+#: inc/classes/class-dli-baseimporter.php:266
+#: inc/classes/class-dli-baseimporter.php:276
 msgid "Credenziali non valide."
 msgstr "Invalid credentials."
 
-#: inc/admin/class-dli-people-file-importer.php:106
+#: inc/admin/class-dli-people-file-importer.php:108
 msgid "Creerebbe la persona (dry-run)."
 msgstr "Would create the person (dry run)."
 
@@ -904,7 +905,7 @@ msgstr "People list"
 msgid "Email"
 msgstr "Email"
 
-#: inc/admin/class-dli-people-file-importer.php:69
+#: inc/admin/class-dli-people-file-importer.php:71
 msgid ""
 "Email associata a più persone esistenti: aggiornamento interrotto per "
 "evitare ambiguità."
@@ -925,7 +926,7 @@ msgstr "Nonce error detected while submitting the form."
 msgid "Errori"
 msgstr "Errors"
 
-#: template-parts/persone/filters.php:70
+#: template-parts/persone/filters.php:71
 #: template-parts/persone/view-tabella.php:163
 msgid "Es. Rossi, Professore…"
 msgstr "E.g. Rossi, Professor..."
@@ -1292,13 +1293,14 @@ msgstr "On the home"
 msgid "In questa sezione"
 msgstr "In this section"
 
-#: template-parts/home/carousel.php:29
+#: template-parts/home/carousel.php:30
 #| msgid ""
 #| "Indicare in Admin->Configurazione gli articoli da mostrare nel carousel."
 msgid "Indicare in Admin->Configurazione gli articoli da mostrare nel carousel"
 msgstr "In Admin->Configure set the articles to show in the carousel"
 
-#: page-templates/contatti.php:75 inc/classes/class-newslettermanager.php:176
+#: page-templates/contatti.php:75
+#: inc/classes/class-dli-newsletter-manager.php:60
 #: tests/integration/DLI_Contact_Form_Integration_Test.php:346
 msgid "Indicare un indirizzo email valido."
 msgstr "Please provide a valid email address."
@@ -1310,6 +1312,10 @@ msgstr "Please provide a valid email address."
 #: single-spinoff.php:84 single-spinoff.php:87
 msgid "Indietro"
 msgstr "Back"
+
+#: single-progetto.php:163 single-progetto.php:252
+msgid "Indirizzi di ricerca"
+msgstr "Research activities"
 
 #: single-luogo.php:180 inc/admin/class-dli-page-import-admin.php:527
 msgid "Indirizzo"
@@ -1471,7 +1477,7 @@ msgstr ""
 msgid "La lingua richiesta non esiste in questo sito."
 msgstr "The requested language does not exist on this site."
 
-#: inc/classes/class-newslettermanager.php:258
+#: inc/classes/class-dli-newsletter-manager.php:141
 msgid "La Newslettere è disabilitata"
 msgstr "The Newsletter is disabled"
 
@@ -1558,7 +1564,7 @@ msgstr "Header logo"
 msgid "Logo di uno spin-off (elenco degli spin-off)"
 msgstr "Spin-off logo (list of spin-offs)"
 
-#: inc/classes/class-patentmanager.php:83
+#: inc/classes/class-dli-patent-manager.php:83
 msgid "Logo Identificativo dell'Brevetto"
 msgstr "Patent Identification Logo"
 
@@ -1637,7 +1643,7 @@ msgstr "Brand and model"
 msgid "marzo"
 msgstr "march"
 
-#: functions.php:216
+#: functions.php:218
 msgid "Menu a piè di pagina di link - footer"
 msgstr "Footer link menu - footer"
 
@@ -1645,19 +1651,19 @@ msgstr "Footer link menu - footer"
 msgid "Menu contatti"
 msgstr "Contacts menu"
 
-#: functions.php:214
+#: functions.php:216
 msgid "Menu header di link in alto a destra"
 msgstr "Header link menu - top right"
 
-#: functions.php:215
+#: functions.php:217
 msgid "Menu link utili - footer"
 msgstr "Useful link menu - footer"
 
-#: functions.php:212
+#: functions.php:214
 msgid "Menu principale di link a sinistra"
 msgstr "Main link menu - top left"
 
-#: functions.php:213
+#: functions.php:215
 msgid "Menu secondario multilevel a destra"
 msgstr "Multilevel secondary right menu"
 
@@ -1674,7 +1680,7 @@ msgstr "Message sent successfully"
 msgid "Messaggio non inviato"
 msgstr "Message not sent"
 
-#: inc/classes/class-base-importer.php:231
+#: inc/classes/class-dli-baseimporter.php:232
 msgid "Metodo non consentito. Usare POST."
 msgstr "This method is not allowed. Use POST."
 
@@ -1716,7 +1722,7 @@ msgstr "Execution mode: %1$s | Import mode: %2$s | File: %3$s"
 msgid "Modalità importazione"
 msgstr "Import mode"
 
-#: inc/classes/class-patentmanager.php:51
+#: inc/classes/class-dli-patent-manager.php:51
 msgid "Modifica area tematica"
 msgstr "Edit thematic area"
 
@@ -1750,7 +1756,7 @@ msgstr "Show/hide navigation"
 msgid "Mostra/Nascondi le sottovoci di %s"
 msgstr "Show/Hide the subitems of %s"
 
-#: inc/classes/class-patentmanager.php:148
+#: inc/classes/class-dli-patent-manager.php:148
 msgid "N/D"
 msgstr "N/A"
 
@@ -1866,7 +1872,7 @@ msgstr "You do not have permission to edit this user."
 msgid "Non hai installato cookie di terze parti"
 msgstr "You have not installed third-party cookies"
 
-#: inc/classes/class-base-importer.php:240
+#: inc/classes/class-dli-baseimporter.php:241
 msgid "Non sei autenticato."
 msgstr "You are not authenticated."
 
@@ -1936,7 +1942,7 @@ msgstr "Deposit number"
 msgid "Numero di deposito"
 msgstr "Deposit number"
 
-#: inc/classes/class-patentmanager.php:54
+#: inc/classes/class-dli-patent-manager.php:54
 msgid "Nuova area tematica"
 msgstr "New thematic area"
 
@@ -1986,7 +1992,7 @@ msgstr ""
 "title=\"Return to previous page\">Go back</a> or use the menu to continue "
 "browsing."
 
-#: inc/reserved-area.php:484
+#: inc/reserved-area.php:496
 msgid "Oppure accedi con le credenziali di WordPress:"
 msgstr "Or sign in with your WordPress credentials:"
 
@@ -2065,6 +2071,10 @@ msgstr "Overview - DLI Tools"
 msgid "panoramico"
 msgstr "panoramic"
 
+#: single-progetto.php:154 single-progetto.php:237
+msgid "Partecipanti"
+msgstr "Participants"
+
 #: template-parts/home/hp-sponsor-section.php:59
 msgid "Partner e collaborazioni"
 msgstr "Partners and collaborations."
@@ -2079,7 +2089,7 @@ msgid ""
 "nulla."
 msgstr "To import you must confirm the publication: nothing was written."
 
-#: inc/reserved-area.php:323
+#: inc/reserved-area.php:335
 msgid ""
 "Per questo account l'accesso è possibile solo con il single sign-on "
 "dell'istituto."
@@ -2108,11 +2118,11 @@ msgstr "Breadcrumb"
 msgid "Persona"
 msgstr "Person"
 
-#: inc/admin/class-dli-people-file-importer.php:203
+#: inc/admin/class-dli-people-file-importer.php:205
 msgid "Persona aggiornata."
 msgstr "Person updated."
 
-#: inc/admin/class-dli-people-file-importer.php:171
+#: inc/admin/class-dli-people-file-importer.php:173
 msgid "Persona creata."
 msgstr "Person created."
 
@@ -2144,7 +2154,7 @@ msgctxt "Post Type General Name"
 msgid "Banner"
 msgstr "Banner"
 
-#: inc/classes/class-patentmanager.php:77
+#: inc/classes/class-dli-patent-manager.php:77
 msgctxt "Post Type General Name"
 msgid "Brevetti"
 msgstr "Patents"
@@ -2250,8 +2260,8 @@ msgctxt "Post Type Singular Name"
 msgid "Aggiungi un Banner"
 msgstr "Add a Banner"
 
-#: inc/classes/class-patentmanager.php:79
-#: inc/classes/class-patentmanager.php:80
+#: inc/classes/class-dli-patent-manager.php:79
+#: inc/classes/class-dli-patent-manager.php:80
 msgctxt "Post Type Singular Name"
 msgid "Aggiungi un Brevetto"
 msgstr "Add a Patent"
@@ -2309,7 +2319,7 @@ msgctxt "Post Type Singular Name"
 msgid "Banner"
 msgstr "Banner"
 
-#: inc/utils.php:1243 inc/classes/class-patentmanager.php:78
+#: inc/utils.php:1243 inc/classes/class-dli-patent-manager.php:78
 msgctxt "Post Type Singular Name"
 msgid "Brevetto"
 msgstr "Patent"
@@ -2334,7 +2344,7 @@ msgctxt "Post Type Singular Name"
 msgid "Modifica il Banner"
 msgstr "Edit Banner"
 
-#: inc/classes/class-patentmanager.php:81
+#: inc/classes/class-dli-patent-manager.php:81
 msgctxt "Post Type Singular Name"
 msgid "Modifica il Brevetto"
 msgstr "Edit the Patent"
@@ -2439,7 +2449,7 @@ msgctxt "Post Type Singular Name"
 msgid "Visualizza il Banner"
 msgstr "View Banner"
 
-#: inc/classes/class-patentmanager.php:82
+#: inc/classes/class-dli-patent-manager.php:82
 msgctxt "Post Type Singular Name"
 msgid "Visualizza il Brevetto"
 msgstr "View Patent"
@@ -2552,6 +2562,11 @@ msgstr "This section contains the site's content management tools."
 #: inc/admin/class-dli-people-import-admin.php:473
 msgid "Report importazione"
 msgstr "Import report"
+
+#: single-indirizzo-di-ricerca.php:119 single-indirizzo-di-ricerca.php:186
+#: single-progetto.php:147 single-progetto.php:222
+msgid "Responsabile"
+msgstr "Manager"
 
 #: single-risorsa-tecnica.php:235 single-risorsa-tecnica.php:342
 msgid "Responsabili"
@@ -2765,7 +2780,7 @@ msgstr "Remove image"
 msgid "Rimuovi Immagine Banner"
 msgstr "Remove Banner Image"
 
-#: inc/classes/class-patentmanager.php:85
+#: inc/classes/class-dli-patent-manager.php:85
 msgid "Rimuovi Immagine Brevetto"
 msgstr "Remove Patent Image"
 
@@ -2793,7 +2808,7 @@ msgstr "Retype the confirmation code here"
 msgid "Risorsa Tecnica"
 msgstr "Technical Resource"
 
-#: single-progetto.php:193
+#: single-progetto.php:193 single-progetto.php:313
 msgid "Risorse tecniche"
 msgstr "Technical Resources"
 
@@ -2814,11 +2829,11 @@ msgstr "Skip to page"
 msgid "Saltata: già importata"
 msgstr "Skipped: already imported"
 
-#: inc/admin/class-dli-people-file-importer.php:98
+#: inc/admin/class-dli-people-file-importer.php:100
 msgid "Saltata: persona già esistente."
 msgstr "Skipped: person already exists."
 
-#: inc/admin/class-dli-people-file-importer.php:99
+#: inc/admin/class-dli-people-file-importer.php:101
 msgid "Saltata: persona non trovata."
 msgstr "Skipped: person not found."
 
@@ -2902,7 +2917,7 @@ msgstr "Select Image"
 msgid "Seleziona Immagine Banner"
 msgstr "Select Banner Image"
 
-#: inc/classes/class-patentmanager.php:84
+#: inc/classes/class-dli-patent-manager.php:84
 msgid "Seleziona Immagine Brevetto"
 msgstr "Select Patent Image"
 
@@ -3031,7 +3046,7 @@ msgstr "Import tools"
 msgid "Strumenti DLI"
 msgstr "DLI Tools"
 
-#: inc/classes/class-peoplemanager.php:48 template-parts/persone/filters.php:80
+#: inc/classes/class-peoplemanager.php:48 template-parts/persone/filters.php:81
 #: template-parts/persone/view-tabella.php:172
 #: template-parts/persone/view-tabella.php:246
 #: template-parts/persone/view-tabella.php:269
@@ -3057,7 +3072,7 @@ msgstr "Table"
 msgid "TAG"
 msgstr "TAG"
 
-#: inc/classes/class-patentmanager.php:47
+#: inc/classes/class-dli-patent-manager.php:47
 msgctxt "taxonomy general name"
 msgid "Area tematica"
 msgstr "Thematic area"
@@ -3087,7 +3102,7 @@ msgctxt "taxonomy general name"
 msgid "Tipologia luogo"
 msgstr "Place type"
 
-#: inc/classes/class-patentmanager.php:48
+#: inc/classes/class-dli-patent-manager.php:48
 msgctxt "taxonomy singular name"
 msgid "Area tematica"
 msgstr "Thematic area"
@@ -3183,7 +3198,7 @@ msgid "Tipo risorsa"
 msgstr "Resource type"
 
 #: page-templates/luoghi.php:99 page-templates/pubblicazioni.php:183
-#: template-parts/persone/filters.php:97
+#: template-parts/persone/filters.php:98
 #: template-parts/persone/view-tabella.php:191
 #: template-parts/persone/view-tabella.php:242
 #: template-parts/persone/view-tabella.php:266
@@ -3254,12 +3269,12 @@ msgstr ""
 "All the rows of the file are in the chosen language. For a site in more than "
 "one language submit one file per language, with the same page_key."
 
-#: inc/classes/class-peoplemanager.php:43 template-parts/persone/filters.php:83
+#: inc/classes/class-peoplemanager.php:43 template-parts/persone/filters.php:84
 #: template-parts/persone/view-tabella.php:176
 msgid "Tutte le strutture"
 msgstr "All structures"
 
-#: template-parts/persone/filters.php:100
+#: template-parts/persone/filters.php:101
 #: template-parts/persone/view-tabella.php:195
 msgid "Tutte le tipologie"
 msgstr "All types"
@@ -3301,8 +3316,8 @@ msgstr "All projects"
 msgid "Tutti i settori"
 msgstr "All sectors"
 
+#: inc/classes/class-dli-patent-manager.php:50
 #: inc/classes/class-dli-publication-manager.php:70
-#: inc/classes/class-patentmanager.php:50
 #: inc/classes/class-technicalresourcemanager.php:42
 msgid "Tutti i tipi"
 msgstr "All types"
@@ -3323,7 +3338,7 @@ msgstr "upsert (create or update)"
 msgid "Usa come Immagine Banner"
 msgstr "Use as Banner Image"
 
-#: inc/classes/class-patentmanager.php:86
+#: inc/classes/class-dli-patent-manager.php:86
 msgid "Usa come Immagine Brevetto"
 msgstr "Use as Patent Image"
 
@@ -3355,7 +3370,7 @@ msgstr "Use as Sponsor Image"
 msgid "Usa i tab per navigare tra le sezioni operative dell'area."
 msgstr "Use the tabs to navigate between the area's operational sections."
 
-#: inc/classes/class-base-importer.php:281
+#: inc/classes/class-dli-baseimporter.php:282
 #: tests/integration/DLI_Import_Rest_Integration_Test.php:195
 msgid "Utente non autorizzato"
 msgstr "Unauthorized user"

@@ -154,6 +154,12 @@ group together), instantiated by `DLI_LabManager::plugin_setup()`.
   "Configurazione", base key `dli_options`); booleans are the strings `'true'` /
   `'false'`; `dli_get_option_by_lang()` appends `_eng` for non-Italian.
 - Helpers in `inc/utils.php` are guarded by `function_exists()`; this is intentional.
+- Labels that a site may override: `dli_translate( 'Label', __( 'Label', 'design_laboratori_italia' ) )`
+  (`inc/utils.php`) gives the translation saved in the table `wp_dli_custom_translations` for the label, the theme
+  domain and the current language, otherwise the fallback. The fallback is always a literal gettext call at the call
+  site, so that Loco extracts the string; a label passed to gettext through a variable is dropped by the next sync of
+  the catalogue. `DLI_Translate_Calls_Unit_Test` checks the shape of every call and the English translation of every
+  label; `DLI_Translate_Integration_Test` covers the lookup.
 - Class naming is mixed (`DLI_*Manager` and `Event_Manager`-style); follow the
   existing name in the file you edit.
 - Italian is the default language; the English version is a separate
@@ -229,7 +235,7 @@ three families: static checks and tests (run with Composer) and Reports (run wit
 - HTML validity: `npm run html:scan -- <baseUrl>`; requires Java 8+ on `PATH`.
 - Composer validation: `composer validate --no-check-publish` checks the project schema and the consistency of `composer.lock`; Packagist publication metadata is not required. General metadata warnings do not fail validation.
 - Dependency vulnerabilities: `composer audit --locked` and `npm audit --package-lock-only --include=dev --audit-level=high`. Both read the lock files without installing or updating dependencies. The npm audit includes development tools, reports every severity and fails on high or critical findings; no advisory is suppressed. The two audits run as independent CI jobs.
-- Temporary dependency overrides (2026-11-26): `package.json` keeps `@wordpress/env` at `12.1.0` and scopes three corrected dependencies to their parents: `isomorphic-git` `1.38.6` under `@wp-playground/storage`, Express `4.22.3` under `@wp-playground/cli` (resolving `qs` `6.16.2`), and rimraf `6.1.4` under `@wordpress/env` (resolving corrected glob/minimatch versions). Upstream currently requires older dependencies. Remove each override once its parent supports a corrected version; update the lock file, run the full npm audit and the unit/integration suites in the same change. The rimraf 5-to-6 change was also checked with asynchronous, synchronous and glob removal against disposable local fixtures; rimraf 6 requires Node 20 or >=22, already covered by wp-env's Node >=22.13 requirement and the CI's Node 24.
+- Temporary dependency overrides: `package.json` keeps `@wordpress/env` at `12.1.0` and scopes corrected dependencies to their parents: `isomorphic-git` `1.38.8` under `@wp-playground/storage`, Express `4.22.3` under `@wp-playground/cli`, rimraf `6.1.4` under `@wordpress/env`, and `ws` `8.23.2` under `@php-wasm/node` and `@php-wasm/xdebug-bridge`. Remove each override once its parent supports a corrected version; update the lock file, run the full npm audit and the unit/integration suites in the same change. The rimraf 5-to-6 change was also checked with asynchronous, synchronous and glob removal against disposable local fixtures.
 - OpenSSF Scorecard runs remotely on GitHub after changes to the default branch, branch-protection changes and on a weekly schedule. It is observational: it does not run locally and does not block commits.
 - `status` and `html` have a `*:gate` variant (exit code 1 on failure) and a
   `*:compare` variant (compares the two most recent reports); `pa11y:scan:gate`

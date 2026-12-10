@@ -1823,13 +1823,19 @@ if ( ! function_exists( 'dli_decode_unicode_string' ) ) {
 
 if ( ! function_exists( 'dli_translate' ) ) {
 	/**
-	 * Ritorna la traduzione personalizzata se esiste, altrimenti quella di default prodotta da gettext.
+	 * Returns the custom translation of a label saved in the table dli_custom_translations for the current language,
+	 * otherwise the fallback.
 	 *
-	 * @param string $text Source text.
-	 * @param string $domain Text domain.
+	 * The fallback is the gettext translation, written at the call site as a literal so that the extraction of the
+	 * strings (Loco Translate, wp i18n make-pot) finds it:
+	 * dli_translate( 'Responsabile', __( 'Responsabile', 'design_laboratori_italia' ) ).
+	 * DLI_Translate_Calls_Unit_Test checks this shape at every call site.
+	 *
+	 * @param string $label    Label in Italian, the key of the custom translation.
+	 * @param string $fallback Text used when the table has no translation of the label.
 	 * @return string
 	 */
-	function dli_translate( $text, $domain = 'design_laboratori_italia' ) {
+	function dli_translate( $label, $fallback ) {
 		global $wpdb;
 		$table       = $wpdb->prefix . 'dli_custom_translations';
 		$lang        = dli_current_language();
@@ -1837,19 +1843,13 @@ if ( ! function_exists( 'dli_translate' ) ) {
 			$wpdb->prepare(
 				// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Exception decided by the maintainer (2026-10-28): the table name is built from $wpdb->prefix and a constant, not from input. To be fixed with the %i placeholder in the PHPCS clean-up plan.
 				"SELECT translation FROM $table WHERE label = %s AND domain = %s AND lang = %s LIMIT 1",
-				$text,
-				$domain,
+				$label,
+				'design_laboratori_italia',
 				$lang
 			)
 		);
-		// Se esiste una traduzione personalizzata, restituiscila.
-		if ( ! empty( $translation ) ) {
-			return $translation;
-		} else {
-			// Altrimenti, restituisci la traduzione standard fatta con gettext.
-			// phpcs:ignore WordPress.WP.I18n.NonSingularStringLiteralText,WordPress.WP.I18n.NonSingularStringLiteralDomain -- Exception decided by the maintainer (2026-10-28): the text is a literal at every call site; this helper only looks it up at run time. To be revisited in the PHPCS clean-up plan.
-			return __( $text, $domain );
-		}
+
+		return ! empty( $translation ) ? (string) $translation : $fallback;
 	}
 
 }
