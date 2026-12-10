@@ -1,6 +1,6 @@
 {
   "name": "design-laboratori-wordpress-theme",
-  "version": "2.1.5",
+  "version": "2.1.6",
   "description": "Tema Wordpress dei Laboratori Italiani",
   "main": "index.js",
   "scripts": {
@@ -56,7 +56,7 @@
   },
   "homepage": "https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme#readme",
   "dependencies": {
-    "bootstrap-italia": "3.0.0-beta.8"
+    "bootstrap-italia": "3.0.0-beta.9"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",

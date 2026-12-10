@@ -29,8 +29,17 @@ TAGS: Aggiunto (Added), Modificato (Changed), Deprecato (Deprecated), Rimosso (R
 
 
 
-## [2.1.5] - 2026-11-26
+## [2.1.6] - 2026-12-10
+### Modificato
+- Bootstrap Italia aggiornata alla versione 3.0.0-beta.9.
 
+
+
+
+
+## [2.1.5] - 2026-11-26
+### Corretto
+- Bug-fixing
 
 ## [2.1.4] - 2026-11-26
 ### Corretto

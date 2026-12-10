@@ -31,7 +31,6 @@ export { default as Offcanvas } from './plugins/offcanvas.js';
 export { default as Popover } from './plugins/popover.js';
 export { default as ScrollSpy } from './plugins/scrollspy.js';
 export { default as Tab } from './plugins/tab.js';
-export { default as Toast } from './plugins/toast.js';
 export { default as Tooltip } from './plugins/tooltip.js';
 export { default as VideoPlayer } from './plugins/videoplayer.js';
 export { default as AcceptOverlay } from './plugins/accept-overlay.js';
