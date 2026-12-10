@@ -32,9 +32,9 @@ TAGS: Aggiunto (Added), Modificato (Changed), Deprecato (Deprecated), Rimosso (R
 ## [2.1.6] - 2026-12-10
 ### Modificato
 - Bootstrap Italia aggiornata alla versione 3.0.0-beta.9.
-
-
-
+- Aggiornate le librerie di sviluppo: ambienti di test (isomorphic-git, ws) e sito della documentazione (addressable, public_suffix).
+### Corretto
+- Pagine di dettaglio di progetti e indirizzi di ricerca: le etichette «Responsabile» e «Partecipanti» sono di nuovo tradotte in inglese.
 
 
 ## [2.1.5] - 2026-11-26
