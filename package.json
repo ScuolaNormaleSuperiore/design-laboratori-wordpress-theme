@@ -59,15 +59,15 @@
     "bootstrap-italia": "3.0.0-beta.9"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@wordpress/env": "12.1.0",
+    "@playwright/test": "^1.65.2",
+    "@wordpress/env": "12.3.0",
     "clean-css-cli": "^5.6.3",
     "pa11y-ci": "^5.0.0",
     "pa11y-ci-reporter-html": "^9.0.0",
     "playwright": "^1.50.0",
     "sass": "^1.108.2",
     "uglify-js": "^3.17.4",
-    "vnu-jar": "^26.11.20"
+    "vnu-jar": "^26.11.28"
   },
   "overrides": {
     "@wp-playground/storage": {
