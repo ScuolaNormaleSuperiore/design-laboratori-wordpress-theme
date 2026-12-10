@@ -1,6 +1,6 @@
 # Dependabot version updates (OpenSSF Scorecard, Dependency-Update-Tool).
-# Pull requests target `dev`, where the work happens; `main` receives the release pull request.
-# Monthly cadence and few open pull requests: each one must be reviewed by a maintainer.
+# Version update pull requests are disabled; security alerts remain available.
+# Disable Dependabot security updates in GitHub settings to prevent their pull requests too.
 version: 2
 updates:
   - package-ecosystem: github-actions
@@ -8,14 +8,14 @@ updates:
     target-branch: dev
     schedule:
       interval: monthly
-    open-pull-requests-limit: 3
+    open-pull-requests-limit: 0
 
   - package-ecosystem: composer
     directory: /
     target-branch: dev
     schedule:
       interval: monthly
-    open-pull-requests-limit: 3
+    open-pull-requests-limit: 0
     groups:
       composer-dev-tools:
         update-types:
@@ -27,7 +27,7 @@ updates:
     target-branch: dev
     schedule:
       interval: monthly
-    open-pull-requests-limit: 3
+    open-pull-requests-limit: 0
     groups:
       npm-minor-and-patch:
         update-types:
@@ -39,4 +39,4 @@ updates:
     target-branch: dev
     schedule:
       interval: monthly
-    open-pull-requests-limit: 2
+    open-pull-requests-limit: 0
